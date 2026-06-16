@@ -1,0 +1,7 @@
+Metric,Fixed Schedule,Adaptive Schedule
+Average wait time (min),25.77,7.04
+Maximum queue length,778.0,134.0
+Average bus occupancy ratio,0.707,0.467
+Total left-behind events,12256.0,1684.0
+Service level,0.649,0.989
+Total passengers served,1437.0,2191.0
